@@ -3,7 +3,7 @@ import { TEAMS, TEAM_BYES } from "../lib/league.js";
 
 // Built-in player list — Top 350 overall (FantasyPros multi-format avg + injury/handcuff adj)
 // Average of FantasyPros expert consensus rank_ave across PPR, Half-PPR, and Standard draft rankings
-// Generated 2026-11-28T21:34:59.522Z · 350 players · ordered by adjusted consensus rank
+// Generated 2026-11-29T21:34:42.105Z · 350 players · ordered by adjusted consensus rank
 export const RAW_DB = [
   ["Jahmyr Gibbs","RB","DET"], // 1 · avg 1.33
   ["Bijan Robinson","RB","ATL"], // 2 · avg 3.33
@@ -303,7 +303,7 @@ export const RAW_DB = [
   ["Jacob Saylors","RB","DET"], // 296 · avg 316.67
   ["Darnell Washington","TE","PIT"], // 297 · avg 317.67
   ["Isaac Guerendo","RB","SF"], // 298 · avg 317.67
-  ["Jaleel McLaughlin","RB","CLE"], // 299 · avg 317.67
+  ["Jaleel McLaughlin","RB","FA"], // 299 · avg 317.67
   ["Elijah Arroyo","TE","SEA"], // 300 · avg 322.33
   ["Xavier Hutchinson","WR","HOU"], // 301 · avg 323.00
   ["Kareem Hunt","RB","FA"], // 302 · avg 324.00
