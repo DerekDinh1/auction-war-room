@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-01T04:28:05.955Z",
-  "previousGeneratedAt": "2026-11-29T21:34:42.105Z",
-  "summary": "Top-350 re-ranked from FantasyPros · 151 rank moves · 0 in · 0 out",
-  "rankChanges": 151,
+  "generatedAt": "2026-12-02T12:16:25.483Z",
+  "previousGeneratedAt": "2026-12-01T04:28:05.955Z",
+  "summary": "Top-350 re-ranked from FantasyPros · 102 rank moves · 0 in · 0 out",
+  "rankChanges": 102,
   "enteredCount": 0,
   "exitedCount": 0,
   "injuryAdjustments": 30,
@@ -10,67 +10,67 @@
   "highlights": [
     {
       "type": "drop",
+      "name": "Tyjae Spears",
+      "pos": "RB",
+      "team": "TEN",
+      "from": 140,
+      "to": 143
+    },
+    {
+      "type": "rise",
       "name": "Travis Hunter",
       "pos": "WR",
       "team": "JAC",
-      "from": 199,
-      "to": 203
-    },
-    {
-      "type": "rise",
-      "name": "Jerry Jeudy",
-      "pos": "WR",
-      "team": "CLE",
-      "from": 168,
-      "to": 165
+      "from": 203,
+      "to": 200
     },
     {
       "type": "drop",
-      "name": "Cam Little",
-      "pos": "K",
-      "team": "JAC",
-      "from": 186,
-      "to": 189
+      "name": "Jauan Jennings",
+      "pos": "WR",
+      "team": "FA",
+      "from": 167,
+      "to": 169
     },
     {
-      "type": "rise",
+      "type": "drop",
       "name": "Kaytron Allen",
       "pos": "RB",
       "team": "MIA",
-      "from": 204,
-      "to": 201
+      "from": 201,
+      "to": 203
     },
     {
       "type": "drop",
-      "name": "Cairo Santos",
-      "pos": "K",
-      "team": "CHI",
-      "from": 216,
-      "to": 219
-    },
-    {
-      "type": "rise",
-      "name": "Isiah Pacheco",
+      "name": "Justice Hill",
       "pos": "RB",
-      "team": "DET",
-      "from": 217,
-      "to": 214
+      "team": "BAL",
+      "from": 210,
+      "to": 212
     },
     {
-      "type": "rise",
-      "name": "Kaleb Johnson",
+      "type": "drop",
+      "name": "Chris Brooks",
       "pos": "RB",
       "team": "GB",
-      "from": 226,
-      "to": 223
+      "from": 234,
+      "to": 236
     },
     {
       "type": "drop",
-      "name": "Jacob Saylors",
-      "pos": "RB",
-      "team": "DET",
-      "from": 296,
-      "to": 299
+      "name": "Tank Dell",
+      "pos": "WR",
+      "team": "HOU",
+      "from": 253,
+      "to": 255
+    },
+    {
+      "type": "drop",
+      "name": "Elijah Sarratt",
+      "pos": "WR",
+      "team": "BAL",
+      "from": 268,
+      "to": 270
     }
   ],
   "injuryHighlights": [],

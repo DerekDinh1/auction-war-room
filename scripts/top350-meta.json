@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T04:28:05.955Z",
+  "generatedAt": "2026-12-02T12:16:25.483Z",
   "method": "Average of FantasyPros PPR + Half-PPR + Standard; injury/handcuff rank adjustments from player-health.json",
   "rankingSources": [
     {
@@ -24,7 +24,7 @@
     "ESPN (8/25–26)",
     "CBS / NFL Network (8/26)"
   ],
-  "healthUpdatedAt": "2026-12-01T04:28:05.955Z",
+  "healthUpdatedAt": "2026-12-02T12:16:25.483Z",
   "injuryAdjustments": 30,
   "count": 350
 }
