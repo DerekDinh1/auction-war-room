@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-02T12:16:25.483Z",
-  "previousGeneratedAt": "2026-12-01T04:28:05.955Z",
-  "summary": "Top-350 re-ranked from FantasyPros · 102 rank moves · 0 in · 0 out",
-  "rankChanges": 102,
+  "generatedAt": "2026-12-03T16:19:18.161Z",
+  "previousGeneratedAt": "2026-12-02T12:16:25.483Z",
+  "summary": "Top-350 re-ranked from FantasyPros · 118 rank moves · 0 in · 0 out",
+  "rankChanges": 118,
   "enteredCount": 0,
   "exitedCount": 0,
   "injuryAdjustments": 30,
@@ -10,67 +10,67 @@
   "highlights": [
     {
       "type": "drop",
-      "name": "Tyjae Spears",
-      "pos": "RB",
-      "team": "TEN",
-      "from": 140,
-      "to": 143
+      "name": "Ja'Tavion Sanders",
+      "pos": "TE",
+      "team": "CAR",
+      "from": 340,
+      "to": 344
     },
     {
       "type": "rise",
-      "name": "Travis Hunter",
+      "name": "Chris Olave",
       "pos": "WR",
-      "team": "JAC",
-      "from": 203,
-      "to": 200
+      "team": "NO",
+      "from": 22,
+      "to": 19
     },
     {
       "type": "drop",
-      "name": "Jauan Jennings",
-      "pos": "WR",
-      "team": "FA",
-      "from": 167,
-      "to": 169
-    },
-    {
-      "type": "drop",
-      "name": "Kaytron Allen",
+      "name": "Isiah Pacheco",
       "pos": "RB",
-      "team": "MIA",
-      "from": 201,
-      "to": 203
+      "team": "DET",
+      "from": 215,
+      "to": 218
     },
     {
       "type": "drop",
-      "name": "Justice Hill",
-      "pos": "RB",
-      "team": "BAL",
-      "from": 210,
-      "to": 212
-    },
-    {
-      "type": "drop",
-      "name": "Chris Brooks",
-      "pos": "RB",
-      "team": "GB",
-      "from": 234,
-      "to": 236
-    },
-    {
-      "type": "drop",
-      "name": "Tank Dell",
-      "pos": "WR",
-      "team": "HOU",
-      "from": 253,
-      "to": 255
-    },
-    {
-      "type": "drop",
-      "name": "Elijah Sarratt",
-      "pos": "WR",
-      "team": "BAL",
+      "name": "Shedeur Sanders",
+      "pos": "QB",
+      "team": "CLE",
       "from": 268,
-      "to": 270
+      "to": 271
+    },
+    {
+      "type": "drop",
+      "name": "Oscar Delp",
+      "pos": "TE",
+      "team": "NO",
+      "from": 303,
+      "to": 306
+    },
+    {
+      "type": "drop",
+      "name": "Noah Gray",
+      "pos": "TE",
+      "team": "KC",
+      "from": 327,
+      "to": 330
+    },
+    {
+      "type": "rise",
+      "name": "Trey Smack",
+      "pos": "K",
+      "team": "GB",
+      "from": 331,
+      "to": 328
+    },
+    {
+      "type": "rise",
+      "name": "Odell Beckham Jr.",
+      "pos": "WR",
+      "team": "MIN",
+      "from": 343,
+      "to": 340
     }
   ],
   "injuryHighlights": [],
