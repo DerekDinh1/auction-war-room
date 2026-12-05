@@ -1,78 +1,13 @@
 {
-  "generatedAt": "2026-12-04T21:49:44.270Z",
-  "previousGeneratedAt": "2026-12-03T16:19:18.161Z",
-  "summary": "Top-350 re-ranked from FantasyPros · 117 rank moves · 0 in · 0 out",
-  "rankChanges": 117,
+  "generatedAt": "2026-12-05T21:44:06.009Z",
+  "previousGeneratedAt": "2026-12-04T21:49:44.270Z",
+  "summary": "Top-350 re-ranked from FantasyPros · 0 rank moves · 0 in · 0 out",
+  "rankChanges": 0,
   "enteredCount": 0,
   "exitedCount": 0,
   "injuryAdjustments": 30,
   "count": 350,
-  "highlights": [
-    {
-      "type": "drop",
-      "name": "Deebo Samuel Sr.",
-      "pos": "WR",
-      "team": "SF",
-      "from": 140,
-      "to": 143
-    },
-    {
-      "type": "rise",
-      "name": "Tyjae Spears",
-      "pos": "RB",
-      "team": "TEN",
-      "from": 143,
-      "to": 140
-    },
-    {
-      "type": "drop",
-      "name": "Zachariah Branch",
-      "pos": "WR",
-      "team": "ATL",
-      "from": 215,
-      "to": 218
-    },
-    {
-      "type": "drop",
-      "name": "James Conner",
-      "pos": "RB",
-      "team": "ARI",
-      "from": 216,
-      "to": 219
-    },
-    {
-      "type": "rise",
-      "name": "Cairo Santos",
-      "pos": "K",
-      "team": "CHI",
-      "from": 219,
-      "to": 216
-    },
-    {
-      "type": "drop",
-      "name": "Chris Olave",
-      "pos": "WR",
-      "team": "NO",
-      "from": 19,
-      "to": 21
-    },
-    {
-      "type": "drop",
-      "name": "Harold Fannin Jr.",
-      "pos": "TE",
-      "team": "CLE",
-      "from": 79,
-      "to": 81
-    },
-    {
-      "type": "rise",
-      "name": "Isaiah Likely",
-      "pos": "TE",
-      "team": "NYG",
-      "from": 121,
-      "to": 119
-    }
-  ],
+  "highlights": [],
   "injuryHighlights": [],
   "injuryWatch": [
     {
