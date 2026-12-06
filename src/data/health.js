@@ -1,7 +1,7 @@
 import { norm } from "../lib/names.js";
 import { PLAYER_DB } from "./players.js";
 
-// Player health — updated 2026-12-05T21:44:06.009Z
+// Player health — updated 2026-12-06T21:38:35.695Z
 // Sources: FantasyPros injury news (8/23); Yahoo Sports training camp tracker; Fantasy Alarm weekend injury roundup (8/23); CBS Sports camp tracker; Adam Schefter / team beat reporters; ESPN (8/25–26); CBS / NFL Network (8/26)
 // Regenerate via: npm run refresh-board
 export const PLAYER_HEALTH = {
