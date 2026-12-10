@@ -1,13 +1,92 @@
 {
-  "generatedAt": "2026-12-09T00:33:00.724Z",
-  "previousGeneratedAt": "2026-12-08T03:21:56.479Z",
-  "summary": "Top-350 re-ranked from FantasyPros · 0 rank moves · 0 in · 0 out",
-  "rankChanges": 0,
-  "enteredCount": 0,
-  "exitedCount": 0,
+  "generatedAt": "2026-12-10T04:54:54.763Z",
+  "previousGeneratedAt": "2026-12-09T00:33:00.724Z",
+  "summary": "Top-350 re-ranked from FantasyPros · 63 rank moves · 1 in · 1 out",
+  "rankChanges": 63,
+  "enteredCount": 1,
+  "exitedCount": 1,
   "injuryAdjustments": 30,
   "count": 350,
-  "highlights": [],
+  "highlights": [
+    {
+      "type": "drop",
+      "name": "Roman Wilson",
+      "pos": "WR",
+      "team": "PIT",
+      "from": 328,
+      "to": 332
+    },
+    {
+      "type": "rise",
+      "name": "Travis Hunter",
+      "pos": "WR",
+      "team": "JAC",
+      "from": 203,
+      "to": 200
+    },
+    {
+      "type": "rise",
+      "name": "Zachariah Branch",
+      "pos": "WR",
+      "team": "ATL",
+      "from": 219,
+      "to": 216
+    },
+    {
+      "type": "rise",
+      "name": "Oscar Delp",
+      "pos": "TE",
+      "team": "NO",
+      "from": 306,
+      "to": 303
+    },
+    {
+      "type": "drop",
+      "name": "Mike Washington Jr.",
+      "pos": "RB",
+      "team": "LV",
+      "from": 103,
+      "to": 105
+    },
+    {
+      "type": "rise",
+      "name": "Greg Dulcich",
+      "pos": "TE",
+      "team": "MIA",
+      "from": 224,
+      "to": 222
+    },
+    {
+      "type": "drop",
+      "name": "Seth McGowan",
+      "pos": "RB",
+      "team": "IND",
+      "from": 249,
+      "to": 251
+    },
+    {
+      "type": "rise",
+      "name": "Jordan James",
+      "pos": "RB",
+      "team": "SF",
+      "from": 252,
+      "to": 250
+    },
+    {
+      "type": "entered",
+      "name": "Ty Simpson",
+      "pos": "QB",
+      "team": "LAR",
+      "rank": 350
+    },
+    {
+      "type": "exited",
+      "name": "Joe Mixon",
+      "pos": "RB",
+      "team": "FA",
+      "rank": 349
+    }
+  ],
   "injuryHighlights": [],
   "injuryWatch": [
     {
