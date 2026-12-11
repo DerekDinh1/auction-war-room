@@ -285,6 +285,20 @@
     "sortAvg": 19.67
   },
   {
+    "name": "Kenneth Walker III",
+    "pos": "RB",
+    "team": "KC",
+    "avg": 20,
+    "ranks": {
+      "PPR": 23,
+      "HALF": 18,
+      "STD": 19
+    },
+    "nSources": 3,
+    "adj": 0,
+    "sortAvg": 20
+  },
+  {
     "name": "Chris Olave",
     "pos": "WR",
     "team": "NO",
@@ -293,20 +307,6 @@
       "PPR": 16,
       "HALF": 22,
       "STD": 23
-    },
-    "nSources": 3,
-    "adj": 0,
-    "sortAvg": 20.33
-  },
-  {
-    "name": "Kenneth Walker III",
-    "pos": "RB",
-    "team": "KC",
-    "avg": 20.33,
-    "ranks": {
-      "PPR": 24,
-      "HALF": 18,
-      "STD": 19
     },
     "nSources": 3,
     "adj": 0,
@@ -344,15 +344,15 @@
     "name": "Josh Allen",
     "pos": "QB",
     "team": "BUF",
-    "avg": 24,
+    "avg": 24.33,
     "ranks": {
-      "PPR": 23,
+      "PPR": 24,
       "HALF": 25,
       "STD": 24
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 24
+    "sortAvg": 24.33
   },
   {
     "name": "DeVonta Smith",
@@ -498,15 +498,15 @@
     "name": "Drake Maye",
     "pos": "QB",
     "team": "NE",
-    "avg": 37.67,
+    "avg": 38,
     "ranks": {
       "PPR": 36,
-      "HALF": 42,
+      "HALF": 43,
       "STD": 35
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 37.67
+    "sortAvg": 38
   },
   {
     "name": "Ladd McConkey",
@@ -700,17 +700,17 @@
     "name": "Emeka Egbuka",
     "pos": "WR",
     "team": "TB",
-    "avg": 40.67,
+    "avg": 40.33,
     "ranks": {
       "PPR": 42,
-      "HALF": 43,
+      "HALF": 42,
       "STD": 37
     },
     "nSources": 3,
     "adj": 12,
     "healthStatus": "Q",
     "healthNote": "Turf toe sprain — Week 1 availability in doubt",
-    "sortAvg": 52.67
+    "sortAvg": 52.33
   },
   {
     "name": "DJ Moore",
@@ -1028,15 +1028,15 @@
     "name": "Dak Prescott",
     "pos": "QB",
     "team": "DAL",
-    "avg": 74.67,
+    "avg": 74.33,
     "ranks": {
       "PPR": 76,
-      "HALF": 75,
+      "HALF": 74,
       "STD": 73
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 74.67
+    "sortAvg": 74.33
   },
   {
     "name": "DK Metcalf",
@@ -1051,20 +1051,6 @@
     "nSources": 3,
     "adj": 0,
     "sortAvg": 74.67
-  },
-  {
-    "name": "Rico Dowdle",
-    "pos": "RB",
-    "team": "PIT",
-    "avg": 77.67,
-    "ranks": {
-      "PPR": 82,
-      "HALF": 74,
-      "STD": 77
-    },
-    "nSources": 3,
-    "adj": 0,
-    "sortAvg": 77.67
   },
   {
     "name": "Brian Thomas Jr.",
@@ -1095,6 +1081,20 @@
     "sortAvg": 78
   },
   {
+    "name": "Rico Dowdle",
+    "pos": "RB",
+    "team": "PIT",
+    "avg": 78.33,
+    "ranks": {
+      "PPR": 83,
+      "HALF": 75,
+      "STD": 77
+    },
+    "nSources": 3,
+    "adj": 0,
+    "sortAvg": 78.33
+  },
+  {
     "name": "Chris Godwin Jr.",
     "pos": "WR",
     "team": "TB",
@@ -1123,6 +1123,22 @@
     "sortAvg": 81
   },
   {
+    "name": "Tucker Kraft",
+    "pos": "TE",
+    "team": "GB",
+    "avg": 69.33,
+    "ranks": {
+      "PPR": 78,
+      "HALF": 68,
+      "STD": 62
+    },
+    "nSources": 3,
+    "adj": 12,
+    "healthStatus": "Q",
+    "healthNote": "Knee — returned to team drills 8/26; still monitoring",
+    "sortAvg": 81.33
+  },
+  {
     "name": "Harold Fannin Jr.",
     "pos": "TE",
     "team": "CLE",
@@ -1135,22 +1151,6 @@
     "nSources": 3,
     "adj": 0,
     "sortAvg": 81.33
-  },
-  {
-    "name": "Tucker Kraft",
-    "pos": "TE",
-    "team": "GB",
-    "avg": 69.67,
-    "ranks": {
-      "PPR": 79,
-      "HALF": 68,
-      "STD": 62
-    },
-    "nSources": 3,
-    "adj": 12,
-    "healthStatus": "Q",
-    "healthNote": "Knee — returned to team drills 8/26; still monitoring",
-    "sortAvg": 81.67
   },
   {
     "name": "Courtland Sutton",
@@ -1237,6 +1237,22 @@
     "sortAvg": 90.67
   },
   {
+    "name": "Sam LaPorta",
+    "pos": "TE",
+    "team": "DET",
+    "avg": 79.33,
+    "ranks": {
+      "PPR": 82,
+      "HALF": 78,
+      "STD": 78
+    },
+    "nSources": 3,
+    "adj": 12,
+    "healthStatus": "Q",
+    "healthNote": "Hip/undisclosed — missed recent practice",
+    "sortAvg": 91.33
+  },
+  {
     "name": "Blake Corum",
     "pos": "RB",
     "team": "LAR",
@@ -1249,22 +1265,6 @@
     "nSources": 3,
     "adj": 0,
     "sortAvg": 91.33
-  },
-  {
-    "name": "Sam LaPorta",
-    "pos": "TE",
-    "team": "DET",
-    "avg": 79.67,
-    "ranks": {
-      "PPR": 83,
-      "HALF": 78,
-      "STD": 78
-    },
-    "nSources": 3,
-    "adj": 12,
-    "healthStatus": "Q",
-    "healthNote": "Hip/undisclosed — missed recent practice",
-    "sortAvg": 91.67
   },
   {
     "name": "Chuba Hubbard",
@@ -1284,15 +1284,15 @@
     "name": "Brock Purdy",
     "pos": "QB",
     "team": "SF",
-    "avg": 93.33,
+    "avg": 93.67,
     "ranks": {
       "PPR": 94,
-      "HALF": 94,
+      "HALF": 95,
       "STD": 92
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 93.33
+    "sortAvg": 93.67
   },
   {
     "name": "Bo Nix",
@@ -1312,15 +1312,15 @@
     "name": "Stefon Diggs",
     "pos": "WR",
     "team": "WAS",
-    "avg": 97,
+    "avg": 96.67,
     "ranks": {
       "PPR": 89,
-      "HALF": 95,
+      "HALF": 94,
       "STD": 107
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 97
+    "sortAvg": 96.67
   },
   {
     "name": "MarShawn Lloyd",
@@ -1351,6 +1351,20 @@
     "sortAvg": 98.67
   },
   {
+    "name": "Jordan Mason",
+    "pos": "RB",
+    "team": "MIN",
+    "avg": 99.33,
+    "ranks": {
+      "PPR": 110,
+      "HALF": 97,
+      "STD": 91
+    },
+    "nSources": 3,
+    "adj": 0,
+    "sortAvg": 99.33
+  },
+  {
     "name": "RJ Harvey",
     "pos": "RB",
     "team": "DEN",
@@ -1363,20 +1377,6 @@
     "nSources": 3,
     "adj": 0,
     "sortAvg": 99.33
-  },
-  {
-    "name": "Jordan Mason",
-    "pos": "RB",
-    "team": "MIN",
-    "avg": 99.67,
-    "ranks": {
-      "PPR": 111,
-      "HALF": 97,
-      "STD": 91
-    },
-    "nSources": 3,
-    "adj": 0,
-    "sortAvg": 99.67
   },
   {
     "name": "Jayden Reed",
@@ -1440,16 +1440,16 @@
     "name": "Tyler Allgeier",
     "pos": "RB",
     "team": "ARI",
-    "avg": 130.33,
+    "avg": 130.67,
     "ranks": {
       "PPR": 133,
-      "HALF": 129,
+      "HALF": 130,
       "STD": 129
     },
     "nSources": 3,
     "adj": -28,
     "handcuffBoost": "Handcuff for Jeremiyah Love (Q)",
-    "sortAvg": 102.33000000000001
+    "sortAvg": 102.66999999999999
   },
   {
     "name": "Travis Kelce",
@@ -1466,22 +1466,6 @@
     "sortAvg": 102.67
   },
   {
-    "name": "Michael Pittman Jr.",
-    "pos": "WR",
-    "team": "PIT",
-    "avg": 91,
-    "ranks": {
-      "PPR": 78,
-      "HALF": 90,
-      "STD": 105
-    },
-    "nSources": 3,
-    "adj": 12,
-    "healthStatus": "Q",
-    "healthNote": "Hamstring — minor, expected ready Week 1",
-    "sortAvg": 103
-  },
-  {
     "name": "Mike Washington Jr.",
     "pos": "RB",
     "team": "LV",
@@ -1495,6 +1479,22 @@
     "adj": -38,
     "handcuffBoost": "Handcuff for Ashton Jeanty (D)",
     "sortAvg": 103
+  },
+  {
+    "name": "Michael Pittman Jr.",
+    "pos": "WR",
+    "team": "PIT",
+    "avg": 91.33,
+    "ranks": {
+      "PPR": 79,
+      "HALF": 90,
+      "STD": 105
+    },
+    "nSources": 3,
+    "adj": 12,
+    "healthStatus": "Q",
+    "healthNote": "Hamstring — minor, expected ready Week 1",
+    "sortAvg": 103.33
   },
   {
     "name": "Jared Goff",
@@ -1584,45 +1584,45 @@
     "name": "Josh Downs",
     "pos": "WR",
     "team": "KC",
-    "avg": 98,
+    "avg": 97.67,
     "ranks": {
       "PPR": 84,
       "HALF": 98,
-      "STD": 112
+      "STD": 111
     },
     "nSources": 3,
     "adj": 12,
     "healthStatus": "Q",
     "healthNote": "Calf — minor; believes he'll resume practicing soon (8/26)",
-    "sortAvg": 110
+    "sortAvg": 109.67
   },
   {
     "name": "Kyler Murray",
     "pos": "QB",
     "team": "MIN",
-    "avg": 110.67,
+    "avg": 110.33,
     "ranks": {
-      "PPR": 110,
+      "PPR": 109,
       "HALF": 112,
       "STD": 110
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 110.67
+    "sortAvg": 110.33
   },
   {
     "name": "Rachaad White",
     "pos": "RB",
     "team": "WAS",
-    "avg": 111,
+    "avg": 112,
     "ranks": {
-      "PPR": 109,
+      "PPR": 111,
       "HALF": 113,
-      "STD": 111
+      "STD": 112
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 111
+    "sortAvg": 112
   },
   {
     "name": "Dallas Goedert",
@@ -1782,15 +1782,15 @@
     "name": "Romeo Doubs",
     "pos": "WR",
     "team": "NE",
-    "avg": 125.67,
+    "avg": 126,
     "ranks": {
-      "PPR": 126,
+      "PPR": 127,
       "HALF": 125,
       "STD": 126
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 125.67
+    "sortAvg": 126
   },
   {
     "name": "Xavier Worthy",
@@ -1852,15 +1852,15 @@
     "name": "Jake Ferguson",
     "pos": "TE",
     "team": "DAL",
-    "avg": 130,
+    "avg": 129.67,
     "ranks": {
       "PPR": 124,
-      "HALF": 130,
+      "HALF": 129,
       "STD": 136
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 130
+    "sortAvg": 129.67
   },
   {
     "name": "Woody Marks",
@@ -1880,15 +1880,15 @@
     "name": "Jalen Coker",
     "pos": "WR",
     "team": "CAR",
-    "avg": 130.67,
+    "avg": 130.33,
     "ranks": {
-      "PPR": 127,
+      "PPR": 126,
       "HALF": 132,
       "STD": 133
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 130.67
+    "sortAvg": 130.33
   },
   {
     "name": "Malik Willis",
@@ -1953,16 +1953,16 @@
     "name": "Jalen McMillan",
     "pos": "WR",
     "team": "TB",
-    "avg": 163.67,
+    "avg": 163.33,
     "ranks": {
       "PPR": 162,
       "HALF": 164,
-      "STD": 165
+      "STD": 164
     },
     "nSources": 3,
     "adj": -28,
     "handcuffBoost": "Handcuff for Emeka Egbuka (Q)",
-    "sortAvg": 135.67
+    "sortAvg": 135.33
   },
   {
     "name": "Rashid Shaheed",
@@ -2234,15 +2234,15 @@
     "name": "Kayshon Boutte",
     "pos": "WR",
     "team": "HOU",
-    "avg": 157.67,
+    "avg": 158,
     "ranks": {
-      "PPR": 158,
+      "PPR": 159,
       "HALF": 158,
       "STD": 157
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 157.67
+    "sortAvg": 158
   },
   {
     "name": "Adonai Mitchell",
@@ -2276,15 +2276,15 @@
     "name": "Dontayvion Wicks",
     "pos": "WR",
     "team": "PHI",
-    "avg": 167,
+    "avg": 166.67,
     "ranks": {
       "PPR": 167,
       "HALF": 163,
-      "STD": 171
+      "STD": 170
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 167
+    "sortAvg": 166.67
   },
   {
     "name": "Bryce Young",
@@ -2304,15 +2304,15 @@
     "name": "Tyrone Tracy Jr.",
     "pos": "RB",
     "team": "NYG",
-    "avg": 169.67,
+    "avg": 169.33,
     "ranks": {
       "PPR": 172,
-      "HALF": 169,
+      "HALF": 168,
       "STD": 168
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 169.67
+    "sortAvg": 169.33
   },
   {
     "name": "Jalen Nailor",
@@ -2357,34 +2357,6 @@
     "sortAvg": 174
   },
   {
-    "name": "Terrance Ferguson",
-    "pos": "TE",
-    "team": "LAR",
-    "avg": 174,
-    "ranks": {
-      "PPR": 195,
-      "HALF": 166,
-      "STD": 161
-    },
-    "nSources": 3,
-    "adj": 0,
-    "sortAvg": 174
-  },
-  {
-    "name": "Jauan Jennings",
-    "pos": "WR",
-    "team": "FA",
-    "avg": 174.33,
-    "ranks": {
-      "PPR": 175,
-      "HALF": 174,
-      "STD": 174
-    },
-    "nSources": 3,
-    "adj": 0,
-    "sortAvg": 174.33
-  },
-  {
     "name": "Tre' Harris",
     "pos": "WR",
     "team": "LAC",
@@ -2397,6 +2369,34 @@
     "nSources": 3,
     "adj": 0,
     "sortAvg": 174.33
+  },
+  {
+    "name": "Jauan Jennings",
+    "pos": "WR",
+    "team": "FA",
+    "avg": 174.67,
+    "ranks": {
+      "PPR": 176,
+      "HALF": 174,
+      "STD": 174
+    },
+    "nSources": 3,
+    "adj": 0,
+    "sortAvg": 174.67
+  },
+  {
+    "name": "Terrance Ferguson",
+    "pos": "TE",
+    "team": "LAR",
+    "avg": 174.67,
+    "ranks": {
+      "PPR": 196,
+      "HALF": 166,
+      "STD": 162
+    },
+    "nSources": 3,
+    "adj": 0,
+    "sortAvg": 174.67
   },
   {
     "name": "Ryan Flournoy",
@@ -2432,8 +2432,8 @@
     "team": "MIN",
     "avg": 181,
     "ranks": {
-      "PPR": 176,
-      "HALF": 168,
+      "PPR": 175,
+      "HALF": 169,
       "STD": 199
     },
     "nSources": 3,
@@ -2455,32 +2455,32 @@
     "sortAvg": 181.33
   },
   {
-    "name": "Omar Cooper Jr.",
-    "pos": "WR",
-    "team": "NYJ",
-    "avg": 183.33,
-    "ranks": {
-      "PPR": 180,
-      "HALF": 181,
-      "STD": 189
-    },
-    "nSources": 3,
-    "adj": 0,
-    "sortAvg": 183.33
-  },
-  {
     "name": "Brandon Aubrey",
     "pos": "K",
     "team": "DAL",
-    "avg": 184,
+    "avg": 183.67,
     "ranks": {
-      "PPR": 181,
-      "HALF": 192,
+      "PPR": 182,
+      "HALF": 190,
       "STD": 179
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 184
+    "sortAvg": 183.67
+  },
+  {
+    "name": "Omar Cooper Jr.",
+    "pos": "WR",
+    "team": "NYJ",
+    "avg": 183.67,
+    "ranks": {
+      "PPR": 180,
+      "HALF": 181,
+      "STD": 190
+    },
+    "nSources": 3,
+    "adj": 0,
+    "sortAvg": 183.67
   },
   {
     "name": "Pat Bryant",
@@ -2502,8 +2502,8 @@
     "team": "MIA",
     "avg": 187.33,
     "ranks": {
-      "PPR": 182,
-      "HALF": 178,
+      "PPR": 181,
+      "HALF": 179,
       "STD": 202
     },
     "nSources": 3,
@@ -2546,8 +2546,8 @@
     "team": "HOU",
     "avg": 190,
     "ranks": {
-      "PPR": 188,
-      "HALF": 197,
+      "PPR": 189,
+      "HALF": 196,
       "STD": 185
     },
     "nSources": 3,
@@ -2572,43 +2572,29 @@
     "name": "Cameron Dicker",
     "pos": "K",
     "team": "LAC",
-    "avg": 191.67,
+    "avg": 191.33,
     "ranks": {
       "PPR": 190,
-      "HALF": 198,
+      "HALF": 197,
       "STD": 187
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 191.67
+    "sortAvg": 191.33
   },
   {
     "name": "Kimani Vidal",
     "pos": "RB",
     "team": "LAC",
-    "avg": 193,
+    "avg": 194,
     "ranks": {
       "PPR": 199,
-      "HALF": 190,
-      "STD": 190
+      "HALF": 192,
+      "STD": 191
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 193
-  },
-  {
-    "name": "Kaelon Black",
-    "pos": "RB",
-    "team": "SF",
-    "avg": 196,
-    "ranks": {
-      "PPR": 207,
-      "HALF": 189,
-      "STD": 192
-    },
-    "nSources": 3,
-    "adj": 0,
-    "sortAvg": 196
+    "sortAvg": 194
   },
   {
     "name": "Calvin Ridley",
@@ -2625,32 +2611,60 @@
     "sortAvg": 196.33
   },
   {
-    "name": "Aaron Rodgers",
-    "pos": "QB",
-    "team": "FA",
-    "avg": 197,
+    "name": "Kaelon Black",
+    "pos": "RB",
+    "team": "SF",
+    "avg": 196.67,
     "ranks": {
-      "PPR": 193,
-      "HALF": 185,
-      "STD": 213
+      "PPR": 207,
+      "HALF": 191,
+      "STD": 192
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 197
+    "sortAvg": 196.67
+  },
+  {
+    "name": "Aaron Rodgers",
+    "pos": "QB",
+    "team": "FA",
+    "avg": 197.33,
+    "ranks": {
+      "PPR": 193,
+      "HALF": 187,
+      "STD": 212
+    },
+    "nSources": 3,
+    "adj": 0,
+    "sortAvg": 197.33
   },
   {
     "name": "Kenyon Sadiq",
     "pos": "TE",
     "team": "NYJ",
-    "avg": 197,
+    "avg": 197.33,
     "ranks": {
       "PPR": 205,
-      "HALF": 183,
+      "HALF": 184,
       "STD": 203
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 197
+    "sortAvg": 197.33
+  },
+  {
+    "name": "Cam Little",
+    "pos": "K",
+    "team": "JAC",
+    "avg": 198.33,
+    "ranks": {
+      "PPR": 195,
+      "HALF": 205,
+      "STD": 195
+    },
+    "nSources": 3,
+    "adj": 0,
+    "sortAvg": 198.33
   },
   {
     "name": "Malik Davis",
@@ -2667,90 +2681,62 @@
     "sortAvg": 199.33
   },
   {
-    "name": "Cam Little",
-    "pos": "K",
-    "team": "JAC",
-    "avg": 199.67,
-    "ranks": {
-      "PPR": 194,
-      "HALF": 210,
-      "STD": 195
-    },
-    "nSources": 3,
-    "adj": 0,
-    "sortAvg": 199.67
-  },
-  {
     "name": "Sean Tucker",
     "pos": "RB",
     "team": "TB",
-    "avg": 201,
+    "avg": 201.33,
     "ranks": {
       "PPR": 206,
-      "HALF": 196,
-      "STD": 201
+      "HALF": 198,
+      "STD": 200
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 201
+    "sortAvg": 201.33
   },
   {
     "name": "Jason Myers",
     "pos": "K",
     "team": "SEA",
-    "avg": 203.33,
+    "avg": 202.33,
     "ranks": {
       "PPR": 197,
-      "HALF": 215,
+      "HALF": 212,
       "STD": 198
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 203.33
+    "sortAvg": 202.33
   },
   {
     "name": "Alvin Kamara",
     "pos": "RB",
     "team": "NO",
-    "avg": 161,
+    "avg": 160.33,
     "ranks": {
-      "PPR": 159,
+      "PPR": 158,
       "HALF": 162,
-      "STD": 162
+      "STD": 161
     },
     "nSources": 3,
     "adj": 45,
     "healthStatus": "OUT",
     "healthNote": "MCL sprain — expected out ~1 month",
-    "sortAvg": 206
+    "sortAvg": 205.33
   },
   {
     "name": "Chris Bell",
     "pos": "WR",
     "team": "MIA",
-    "avg": 206.33,
+    "avg": 208.67,
     "ranks": {
-      "PPR": 202,
-      "HALF": 200,
-      "STD": 217
-    },
-    "nSources": 3,
-    "adj": 0,
-    "sortAvg": 206.33
-  },
-  {
-    "name": "Jaylin Noel",
-    "pos": "WR",
-    "team": "HOU",
-    "avg": 208,
-    "ranks": {
-      "PPR": 203,
-      "HALF": 203,
+      "PPR": 204,
+      "HALF": 204,
       "STD": 218
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 208
+    "sortAvg": 208.67
   },
   {
     "name": "Eddy Pineiro",
@@ -2767,18 +2753,32 @@
     "sortAvg": 208.67
   },
   {
-    "name": "Nicholas Singleton",
-    "pos": "RB",
-    "team": "TEN",
+    "name": "Jaylin Noel",
+    "pos": "WR",
+    "team": "HOU",
     "avg": 209,
     "ranks": {
-      "PPR": 214,
-      "HALF": 213,
-      "STD": 200
+      "PPR": 203,
+      "HALF": 207,
+      "STD": 217
     },
     "nSources": 3,
     "adj": 0,
     "sortAvg": 209
+  },
+  {
+    "name": "Nicholas Singleton",
+    "pos": "RB",
+    "team": "TEN",
+    "avg": 209.67,
+    "ranks": {
+      "PPR": 214,
+      "HALF": 214,
+      "STD": 201
+    },
+    "nSources": 3,
+    "adj": 0,
+    "sortAvg": 209.67
   },
   {
     "name": "Pat Freiermuth",
@@ -2798,43 +2798,43 @@
     "name": "Rashod Bateman",
     "pos": "WR",
     "team": "BAL",
-    "avg": 211,
-    "ranks": {
-      "PPR": 221,
-      "HALF": 206,
-      "STD": 206
-    },
-    "nSources": 3,
-    "adj": 0,
-    "sortAvg": 211
-  },
-  {
-    "name": "Oronde Gadsden II",
-    "pos": "TE",
-    "team": "LAC",
     "avg": 211.67,
     "ranks": {
-      "PPR": 227,
-      "HALF": 199,
-      "STD": 209
+      "PPR": 221,
+      "HALF": 208,
+      "STD": 206
     },
     "nSources": 3,
     "adj": 0,
     "sortAvg": 211.67
   },
   {
+    "name": "Oronde Gadsden II",
+    "pos": "TE",
+    "team": "LAC",
+    "avg": 212.33,
+    "ranks": {
+      "PPR": 227,
+      "HALF": 201,
+      "STD": 209
+    },
+    "nSources": 3,
+    "adj": 0,
+    "sortAvg": 212.33
+  },
+  {
     "name": "Travis Hunter",
     "pos": "WR",
     "team": "JAC",
-    "avg": 213.33,
+    "avg": 212.67,
     "ranks": {
-      "PPR": 212,
+      "PPR": 210,
       "HALF": 217,
       "STD": 211
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 213.33
+    "sortAvg": 212.67
   },
   {
     "name": "Gunnar Helm",
@@ -2851,159 +2851,159 @@
     "sortAvg": 214.33
   },
   {
-    "name": "Kaytron Allen",
-    "pos": "RB",
-    "team": "MIA",
-    "avg": 214.33,
-    "ranks": {
-      "PPR": 230,
-      "HALF": 205,
-      "STD": 208
-    },
-    "nSources": 3,
-    "adj": 0,
-    "sortAvg": 214.33
-  },
-  {
     "name": "Malachi Fields",
     "pos": "WR",
     "team": "NYG",
-    "avg": 214.67,
+    "avg": 215.33,
     "ranks": {
-      "PPR": 210,
-      "HALF": 212,
+      "PPR": 211,
+      "HALF": 213,
       "STD": 222
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 214.67
+    "sortAvg": 215.33
   },
   {
-    "name": "Geno Smith",
-    "pos": "QB",
-    "team": "NYJ",
-    "avg": 217.33,
+    "name": "Kaytron Allen",
+    "pos": "RB",
+    "team": "MIA",
+    "avg": 216.33,
     "ranks": {
-      "PPR": 209,
-      "HALF": 202,
-      "STD": 241
+      "PPR": 232,
+      "HALF": 209,
+      "STD": 208
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 217.33
+    "sortAvg": 216.33
   },
   {
     "name": "Tyler Loop",
     "pos": "K",
     "team": "BAL",
-    "avg": 218,
+    "avg": 216.67,
     "ranks": {
       "PPR": 208,
-      "HALF": 231,
-      "STD": 215
+      "HALF": 228,
+      "STD": 214
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 218
+    "sortAvg": 216.67
+  },
+  {
+    "name": "Geno Smith",
+    "pos": "QB",
+    "team": "NYJ",
+    "avg": 218.33,
+    "ranks": {
+      "PPR": 209,
+      "HALF": 206,
+      "STD": 240
+    },
+    "nSources": 3,
+    "adj": 0,
+    "sortAvg": 218.33
   },
   {
     "name": "Jake Bates",
     "pos": "K",
     "team": "DET",
-    "avg": 219,
+    "avg": 218.67,
     "ranks": {
-      "PPR": 211,
-      "HALF": 226,
+      "PPR": 212,
+      "HALF": 224,
       "STD": 220
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 219
-  },
-  {
-    "name": "Najee Harris",
-    "pos": "RB",
-    "team": "FA",
-    "avg": 219.67,
-    "ranks": {
-      "PPR": 233,
-      "HALF": 214,
-      "STD": 212
-    },
-    "nSources": 3,
-    "adj": 0,
-    "sortAvg": 219.67
-  },
-  {
-    "name": "Isaac TeSlaa",
-    "pos": "WR",
-    "team": "DET",
-    "avg": 221,
-    "ranks": {
-      "PPR": 224,
-      "HALF": 225,
-      "STD": 214
-    },
-    "nSources": 3,
-    "adj": 0,
-    "sortAvg": 221
+    "sortAvg": 218.67
   },
   {
     "name": "Kendre Miller",
     "pos": "RB",
     "team": "DAL",
-    "avg": 271,
+    "avg": 270.33,
     "ranks": {
       "PPR": 277,
-      "HALF": 271,
-      "STD": 265
+      "HALF": 270,
+      "STD": 264
     },
     "nSources": 3,
     "adj": -50,
     "handcuffBoost": "Handcuff for Alvin Kamara (OUT)",
-    "sortAvg": 221
+    "sortAvg": 220.32999999999998
+  },
+  {
+    "name": "Najee Harris",
+    "pos": "RB",
+    "team": "FA",
+    "avg": 220.33,
+    "ranks": {
+      "PPR": 233,
+      "HALF": 215,
+      "STD": 213
+    },
+    "nSources": 3,
+    "adj": 0,
+    "sortAvg": 220.33
+  },
+  {
+    "name": "Isaac TeSlaa",
+    "pos": "WR",
+    "team": "DET",
+    "avg": 222.33,
+    "ranks": {
+      "PPR": 226,
+      "HALF": 226,
+      "STD": 215
+    },
+    "nSources": 3,
+    "adj": 0,
+    "sortAvg": 222.33
   },
   {
     "name": "Cade Otton",
     "pos": "TE",
     "team": "TB",
-    "avg": 224.33,
+    "avg": 224,
     "ranks": {
-      "PPR": 226,
-      "HALF": 209,
+      "PPR": 224,
+      "HALF": 210,
       "STD": 238
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 224.33
+    "sortAvg": 224
   },
   {
     "name": "Cooper Kupp",
     "pos": "WR",
     "team": "SEA",
-    "avg": 224.33,
+    "avg": 224.67,
     "ranks": {
       "PPR": 218,
-      "HALF": 219,
+      "HALF": 220,
       "STD": 236
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 224.33
+    "sortAvg": 224.67
   },
   {
     "name": "Justice Hill",
     "pos": "RB",
     "team": "BAL",
-    "avg": 224.67,
+    "avg": 225,
     "ranks": {
       "PPR": 219,
-      "HALF": 220,
+      "HALF": 221,
       "STD": 235
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 224.67
+    "sortAvg": 225
   },
   {
     "name": "George Holani",
@@ -3020,20 +3020,6 @@
     "sortAvg": 226.67
   },
   {
-    "name": "Isiah Pacheco",
-    "pos": "RB",
-    "team": "DET",
-    "avg": 227,
-    "ranks": {
-      "PPR": 235,
-      "HALF": 236,
-      "STD": 210
-    },
-    "nSources": 3,
-    "adj": 0,
-    "sortAvg": 227
-  },
-  {
     "name": "Darnell Mooney",
     "pos": "WR",
     "team": "NYG",
@@ -3048,28 +3034,56 @@
     "sortAvg": 227.67
   },
   {
-    "name": "Zachariah Branch",
-    "pos": "WR",
-    "team": "ATL",
-    "avg": 229.33,
+    "name": "Isiah Pacheco",
+    "pos": "RB",
+    "team": "DET",
+    "avg": 228,
     "ranks": {
-      "PPR": 231,
-      "HALF": 223,
-      "STD": 234
+      "PPR": 235,
+      "HALF": 239,
+      "STD": 210
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 229.33
+    "sortAvg": 228
+  },
+  {
+    "name": "Zachariah Branch",
+    "pos": "WR",
+    "team": "ATL",
+    "avg": 228.33,
+    "ranks": {
+      "PPR": 230,
+      "HALF": 223,
+      "STD": 232
+    },
+    "nSources": 3,
+    "adj": 0,
+    "sortAvg": 228.33
   },
   {
     "name": "Evan McPherson",
     "pos": "K",
     "team": "CIN",
-    "avg": 229.67,
+    "avg": 229,
     "ranks": {
       "PPR": 220,
-      "HALF": 244,
+      "HALF": 242,
       "STD": 225
+    },
+    "nSources": 3,
+    "adj": 0,
+    "sortAvg": 229
+  },
+  {
+    "name": "Cairo Santos",
+    "pos": "K",
+    "team": "CHI",
+    "avg": 229.67,
+    "ranks": {
+      "PPR": 223,
+      "HALF": 236,
+      "STD": 230
     },
     "nSources": 3,
     "adj": 0,
@@ -3079,88 +3093,74 @@
     "name": "James Conner",
     "pos": "RB",
     "team": "ARI",
-    "avg": 245.67,
+    "avg": 246.33,
     "ranks": {
       "PPR": 244,
-      "HALF": 248,
-      "STD": 245
+      "HALF": 249,
+      "STD": 246
     },
     "nSources": 3,
     "adj": -16,
     "handcuffBoost": "Handcuff for Jeremiyah Love (Q)",
     "healthStatus": "Q",
     "healthNote": "Foot — coach says too early to tell on Week 1 availability (8/26)",
-    "sortAvg": 229.67
-  },
-  {
-    "name": "Cairo Santos",
-    "pos": "K",
-    "team": "CHI",
-    "avg": 230,
-    "ranks": {
-      "PPR": 223,
-      "HALF": 237,
-      "STD": 230
-    },
-    "nSources": 3,
-    "adj": 0,
-    "sortAvg": 230
-  },
-  {
-    "name": "Jaylen Wright",
-    "pos": "RB",
-    "team": "MIA",
-    "avg": 230.33,
-    "ranks": {
-      "PPR": 241,
-      "HALF": 224,
-      "STD": 226
-    },
-    "nSources": 3,
-    "adj": 0,
     "sortAvg": 230.33
   },
   {
     "name": "Chase McLaughlin",
     "pos": "K",
     "team": "TB",
-    "avg": 231.33,
+    "avg": 230.67,
     "ranks": {
       "PPR": 225,
-      "HALF": 240,
+      "HALF": 238,
       "STD": 229
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 231.33
+    "sortAvg": 230.67
+  },
+  {
+    "name": "Jaylen Wright",
+    "pos": "RB",
+    "team": "MIA",
+    "avg": 230.67,
+    "ranks": {
+      "PPR": 241,
+      "HALF": 225,
+      "STD": 226
+    },
+    "nSources": 3,
+    "adj": 0,
+    "sortAvg": 230.67
   },
   {
     "name": "Greg Dulcich",
     "pos": "TE",
     "team": "MIA",
-    "avg": 232.67,
+    "avg": 233.33,
     "ranks": {
-      "PPR": 237,
-      "HALF": 230,
+      "PPR": 238,
+      "HALF": 231,
       "STD": 231
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 232.67
+    "sortAvg": 233.33
   },
   {
     "name": "Kaleb Johnson",
     "pos": "RB",
     "team": "GB",
-    "avg": 233.33,
+    "avg": 233.67,
     "ranks": {
       "PPR": 243,
-      "HALF": 234,
+      "HALF": 235,
       "STD": 223
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 233.33
+    "sortAvg": 233.67
   },
   {
     "name": "Devaughn Vele",
@@ -3168,8 +3168,8 @@
     "team": "NO",
     "avg": 234.33,
     "ranks": {
-      "PPR": 232,
-      "HALF": 228,
+      "PPR": 231,
+      "HALF": 229,
       "STD": 243
     },
     "nSources": 3,
@@ -3177,61 +3177,75 @@
     "sortAvg": 234.33
   },
   {
-    "name": "Caleb Douglas",
-    "pos": "WR",
-    "team": "MIA",
-    "avg": 235.67,
-    "ranks": {
-      "PPR": 228,
-      "HALF": 247,
-      "STD": 232
-    },
-    "nSources": 3,
-    "adj": 0,
-    "sortAvg": 235.67
-  },
-  {
     "name": "Harrison Mevis",
     "pos": "K",
     "team": "FA",
-    "avg": 236,
+    "avg": 235.33,
     "ranks": {
       "PPR": 236,
-      "HALF": 235,
+      "HALF": 233,
       "STD": 237
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 236
+    "sortAvg": 235.33
+  },
+  {
+    "name": "Caleb Douglas",
+    "pos": "WR",
+    "team": "MIA",
+    "avg": 236.67,
+    "ranks": {
+      "PPR": 228,
+      "HALF": 248,
+      "STD": 234
+    },
+    "nSources": 3,
+    "adj": 0,
+    "sortAvg": 236.67
   },
   {
     "name": "Isaiah Davis",
     "pos": "RB",
     "team": "NYJ",
-    "avg": 267,
+    "avg": 268,
     "ranks": {
       "PPR": 264,
-      "HALF": 267,
-      "STD": 270
+      "HALF": 268,
+      "STD": 272
     },
     "nSources": 3,
     "adj": -28,
     "handcuffBoost": "Handcuff for Breece Hall (Q)",
-    "sortAvg": 239
+    "sortAvg": 240
+  },
+  {
+    "name": "Andy Borregales",
+    "pos": "K",
+    "team": "NE",
+    "avg": 241.33,
+    "ranks": {
+      "PPR": 239,
+      "HALF": 246,
+      "STD": 239
+    },
+    "nSources": 3,
+    "adj": 0,
+    "sortAvg": 241.33
   },
   {
     "name": "Germie Bernard",
     "pos": "WR",
     "team": "PIT",
-    "avg": 240,
+    "avg": 241.33,
     "ranks": {
-      "PPR": 238,
-      "HALF": 238,
+      "PPR": 240,
+      "HALF": 240,
       "STD": 244
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 240
+    "sortAvg": 241.33
   },
   {
     "name": "Samaje Perine",
@@ -3239,83 +3253,55 @@
     "team": "CIN",
     "avg": 241.67,
     "ranks": {
-      "PPR": 247,
+      "PPR": 248,
       "HALF": 232,
-      "STD": 246
+      "STD": 245
     },
     "nSources": 3,
     "adj": 0,
     "sortAvg": 241.67
   },
   {
-    "name": "Andy Borregales",
-    "pos": "K",
-    "team": "NE",
-    "avg": 242.67,
+    "name": "Evan Engram",
+    "pos": "TE",
+    "team": "DEN",
+    "avg": 245.67,
     "ranks": {
-      "PPR": 239,
-      "HALF": 249,
-      "STD": 240
+      "PPR": 246,
+      "HALF": 234,
+      "STD": 257
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 242.67
+    "sortAvg": 245.67
   },
   {
     "name": "Ted Hurst III",
     "pos": "WR",
     "team": "TB",
-    "avg": 245,
+    "avg": 245.67,
     "ranks": {
       "PPR": 245,
-      "HALF": 241,
+      "HALF": 243,
       "STD": 249
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 245
+    "sortAvg": 245.67
   },
   {
     "name": "Emanuel Wilson",
     "pos": "RB",
     "team": "SEA",
-    "avg": 245.33,
+    "avg": 246.33,
     "ranks": {
-      "PPR": 252,
+      "PPR": 253,
       "HALF": 245,
-      "STD": 239
+      "STD": 241
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 245.33
-  },
-  {
-    "name": "Evan Engram",
-    "pos": "TE",
-    "team": "DEN",
-    "avg": 245.33,
-    "ranks": {
-      "PPR": 246,
-      "HALF": 233,
-      "STD": 257
-    },
-    "nSources": 3,
-    "adj": 0,
-    "sortAvg": 245.33
-  },
-  {
-    "name": "Chris Brooks",
-    "pos": "RB",
-    "team": "GB",
-    "avg": 248,
-    "ranks": {
-      "PPR": 254,
-      "HALF": 243,
-      "STD": 247
-    },
-    "nSources": 3,
-    "adj": 0,
-    "sortAvg": 248
+    "sortAvg": 246.33
   },
   {
     "name": "Troy Franklin",
@@ -3348,102 +3334,116 @@
     "sortAvg": 248.67
   },
   {
+    "name": "Chris Brooks",
+    "pos": "RB",
+    "team": "GB",
+    "avg": 248.67,
+    "ranks": {
+      "PPR": 255,
+      "HALF": 244,
+      "STD": 247
+    },
+    "nSources": 3,
+    "adj": 0,
+    "sortAvg": 248.67
+  },
+  {
     "name": "Fernando Mendoza",
     "pos": "QB",
     "team": "LV",
-    "avg": 249,
+    "avg": 249.33,
     "ranks": {
       "PPR": 251,
-      "HALF": 229,
+      "HALF": 230,
       "STD": 267
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 249
+    "sortAvg": 249.33
   },
   {
     "name": "Harrison Butker",
     "pos": "K",
     "team": "KC",
-    "avg": 252,
+    "avg": 251.67,
     "ranks": {
       "PPR": 250,
-      "HALF": 254,
+      "HALF": 253,
       "STD": 252
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 252
+    "sortAvg": 251.67
   },
   {
     "name": "Demond Claiborne",
     "pos": "RB",
     "team": "MIN",
-    "avg": 253.67,
+    "avg": 254,
     "ranks": {
       "PPR": 260,
-      "HALF": 246,
+      "HALF": 247,
       "STD": 255
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 253.67
+    "sortAvg": 254
   },
   {
-    "name": "David Njoku",
-    "pos": "TE",
-    "team": "LAC",
+    "name": "Chris Boswell",
+    "pos": "K",
+    "team": "PIT",
     "avg": 254.67,
     "ranks": {
-      "PPR": 257,
-      "HALF": 253,
-      "STD": 254
+      "PPR": 252,
+      "HALF": 259,
+      "STD": 253
     },
     "nSources": 3,
     "adj": 0,
     "sortAvg": 254.67
   },
   {
-    "name": "Chris Boswell",
-    "pos": "K",
-    "team": "PIT",
-    "avg": 255.33,
+    "name": "David Njoku",
+    "pos": "TE",
+    "team": "LAC",
+    "avg": 255,
     "ranks": {
-      "PPR": 253,
-      "HALF": 260,
-      "STD": 253
+      "PPR": 257,
+      "HALF": 254,
+      "STD": 254
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 255.33
+    "sortAvg": 255
   },
   {
     "name": "Ollie Gordon II",
     "pos": "RB",
     "team": "MIA",
-    "avg": 256.67,
+    "avg": 257,
     "ranks": {
       "PPR": 259,
-      "HALF": 255,
+      "HALF": 256,
       "STD": 256
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 256.67
+    "sortAvg": 257
   },
   {
     "name": "Jack Bech",
     "pos": "WR",
     "team": "LV",
-    "avg": 261,
+    "avg": 261.67,
     "ranks": {
       "PPR": 256,
-      "HALF": 259,
-      "STD": 268
+      "HALF": 260,
+      "STD": 269
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 261
+    "sortAvg": 261.67
   },
   {
     "name": "Tyquan Thornton",
@@ -3477,9 +3477,9 @@
     "name": "Keon Coleman",
     "pos": "WR",
     "team": "BUF",
-    "avg": 252.33,
+    "avg": 252,
     "ranks": {
-      "PPR": 255,
+      "PPR": 254,
       "HALF": 251,
       "STD": 251
     },
@@ -3487,21 +3487,21 @@
     "adj": 12,
     "healthStatus": "Q",
     "healthNote": "Sprained foot/toe — injured in Bills preseason opener",
-    "sortAvg": 264.33000000000004
+    "sortAvg": 264
   },
   {
     "name": "Will Reichard",
     "pos": "K",
     "team": "MIN",
-    "avg": 265,
+    "avg": 264.67,
     "ranks": {
       "PPR": 261,
-      "HALF": 273,
+      "HALF": 272,
       "STD": 261
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 265
+    "sortAvg": 264.67
   },
   {
     "name": "Cyrus Allen",
@@ -3521,58 +3521,86 @@
     "name": "Ty Johnson",
     "pos": "RB",
     "team": "BUF",
-    "avg": 265.67,
+    "avg": 265.33,
     "ranks": {
       "PPR": 266,
       "HALF": 262,
-      "STD": 269
+      "STD": 268
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 265.67
+    "sortAvg": 265.33
   },
   {
     "name": "Jordan James",
     "pos": "RB",
     "team": "SF",
-    "avg": 266,
+    "avg": 266.33,
     "ranks": {
       "PPR": 270,
       "HALF": 264,
-      "STD": 264
+      "STD": 265
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 266
+    "sortAvg": 266.33
   },
   {
     "name": "Seth McGowan",
     "pos": "RB",
     "team": "IND",
-    "avg": 266,
+    "avg": 266.33,
     "ranks": {
       "PPR": 268,
-      "HALF": 272,
+      "HALF": 273,
       "STD": 258
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 266
+    "sortAvg": 266.33
   },
   {
     "name": "Devin Neal",
     "pos": "RB",
     "team": "WAS",
-    "avg": 316.67,
+    "avg": 316.33,
     "ranks": {
       "PPR": 317,
-      "HALF": 319,
+      "HALF": 318,
       "STD": 314
     },
     "nSources": 3,
     "adj": -50,
     "handcuffBoost": "Handcuff for Alvin Kamara (OUT)",
-    "sortAvg": 266.67
+    "sortAvg": 266.33
+  },
+  {
+    "name": "Tua Tagovailoa",
+    "pos": "QB",
+    "team": "FA",
+    "avg": 268.67,
+    "ranks": {
+      "PPR": 272,
+      "HALF": 255,
+      "STD": 279
+    },
+    "nSources": 3,
+    "adj": 0,
+    "sortAvg": 268.67
+  },
+  {
+    "name": "Wil Lutz",
+    "pos": "K",
+    "team": "DEN",
+    "avg": 268.67,
+    "ranks": {
+      "PPR": 269,
+      "HALF": 267,
+      "STD": 270
+    },
+    "nSources": 3,
+    "adj": 0,
+    "sortAvg": 268.67
   },
   {
     "name": "Tank Dell",
@@ -3587,34 +3615,6 @@
     "nSources": 3,
     "adj": 0,
     "sortAvg": 269
-  },
-  {
-    "name": "Tua Tagovailoa",
-    "pos": "QB",
-    "team": "FA",
-    "avg": 269.33,
-    "ranks": {
-      "PPR": 273,
-      "HALF": 256,
-      "STD": 279
-    },
-    "nSources": 3,
-    "adj": 0,
-    "sortAvg": 269.33
-  },
-  {
-    "name": "Wil Lutz",
-    "pos": "K",
-    "team": "DEN",
-    "avg": 269.33,
-    "ranks": {
-      "PPR": 269,
-      "HALF": 268,
-      "STD": 271
-    },
-    "nSources": 3,
-    "adj": 0,
-    "sortAvg": 269.33
   },
   {
     "name": "LeQuint Allen Jr.",
@@ -3634,15 +3634,15 @@
     "name": "Elic Ayomanor",
     "pos": "WR",
     "team": "TEN",
-    "avg": 271.67,
+    "avg": 272,
     "ranks": {
-      "PPR": 272,
+      "PPR": 273,
       "HALF": 277,
       "STD": 266
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 271.67
+    "sortAvg": 272
   },
   {
     "name": "Tory Horton",
@@ -3651,8 +3651,8 @@
     "avg": 272,
     "ranks": {
       "PPR": 274,
-      "HALF": 270,
-      "STD": 272
+      "HALF": 271,
+      "STD": 271
     },
     "nSources": 3,
     "adj": 0,
@@ -3690,15 +3690,15 @@
     "name": "Chimere Dike",
     "pos": "WR",
     "team": "TEN",
-    "avg": 276.33,
+    "avg": 276,
     "ranks": {
-      "PPR": 276,
+      "PPR": 275,
       "HALF": 280,
       "STD": 273
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 276.33
+    "sortAvg": 276
   },
   {
     "name": "Mason Taylor",
@@ -3774,9 +3774,9 @@
     "name": "Michael Penix Jr.",
     "pos": "QB",
     "team": "ATL",
-    "avg": 272,
+    "avg": 272.33,
     "ranks": {
-      "PPR": 275,
+      "PPR": 276,
       "HALF": 261,
       "STD": 280
     },
@@ -3784,35 +3784,21 @@
     "adj": 12,
     "healthStatus": "Q",
     "healthNote": "Knee — won't play preseason finale; hopeful for Week 1 at Pittsburgh",
-    "sortAvg": 284
-  },
-  {
-    "name": "Elijah Sarratt",
-    "pos": "WR",
-    "team": "BAL",
-    "avg": 285.33,
-    "ranks": {
-      "PPR": 285,
-      "HALF": 288,
-      "STD": 283
-    },
-    "nSources": 3,
-    "adj": 0,
-    "sortAvg": 285.33
+    "sortAvg": 284.33
   },
   {
     "name": "Shedeur Sanders",
     "pos": "QB",
     "team": "CLE",
-    "avg": 285.33,
+    "avg": 284.67,
     "ranks": {
       "PPR": 283,
       "HALF": 275,
-      "STD": 298
+      "STD": 296
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 285.33
+    "sortAvg": 284.67
   },
   {
     "name": "DJ Giddens",
@@ -3823,6 +3809,20 @@
       "PPR": 289,
       "HALF": 283,
       "STD": 286
+    },
+    "nSources": 3,
+    "adj": 0,
+    "sortAvg": 286
+  },
+  {
+    "name": "Elijah Sarratt",
+    "pos": "WR",
+    "team": "BAL",
+    "avg": 286,
+    "ranks": {
+      "PPR": 285,
+      "HALF": 289,
+      "STD": 284
     },
     "nSources": 3,
     "adj": 0,
@@ -3846,43 +3846,43 @@
     "name": "Devin Singletary",
     "pos": "RB",
     "team": "NYG",
-    "avg": 290.67,
+    "avg": 291,
     "ranks": {
-      "PPR": 287,
+      "PPR": 288,
       "HALF": 286,
       "STD": 299
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 290.67
+    "sortAvg": 291
   },
   {
     "name": "Hollywood Brown",
     "pos": "WR",
     "team": "FA",
-    "avg": 293,
+    "avg": 292.67,
     "ranks": {
       "PPR": 292,
       "HALF": 293,
-      "STD": 294
+      "STD": 293
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 293
+    "sortAvg": 292.67
   },
   {
     "name": "Andrei Iosivas",
     "pos": "WR",
     "team": "CIN",
-    "avg": 293.33,
+    "avg": 293,
     "ranks": {
-      "PPR": 294,
+      "PPR": 293,
       "HALF": 297,
       "STD": 289
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 293.33
+    "sortAvg": 293
   },
   {
     "name": "Adam Randall",
@@ -3899,32 +3899,32 @@
     "sortAvg": 294
   },
   {
-    "name": "Darius Slayton",
+    "name": "Christian Kirk",
     "pos": "WR",
-    "team": "FA",
-    "avg": 294.67,
+    "team": "SF",
+    "avg": 295.67,
     "ranks": {
-      "PPR": 293,
-      "HALF": 294,
+      "PPR": 291,
+      "HALF": 299,
       "STD": 297
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 294.67
+    "sortAvg": 295.67
   },
   {
-    "name": "Christian Kirk",
+    "name": "Darius Slayton",
     "pos": "WR",
-    "team": "SF",
-    "avg": 295.33,
+    "team": "FA",
+    "avg": 295.67,
     "ranks": {
-      "PPR": 291,
-      "HALF": 299,
-      "STD": 296
+      "PPR": 294,
+      "HALF": 295,
+      "STD": 298
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 295.33
+    "sortAvg": 295.67
   },
   {
     "name": "Emari Demercado",
@@ -3944,15 +3944,15 @@
     "name": "Mike Gesicki",
     "pos": "TE",
     "team": "CIN",
-    "avg": 297,
+    "avg": 297.33,
     "ranks": {
       "PPR": 300,
-      "HALF": 301,
+      "HALF": 302,
       "STD": 290
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 297
+    "sortAvg": 297.33
   },
   {
     "name": "Eli Stowers",
@@ -3960,9 +3960,9 @@
     "team": "PHI",
     "avg": 298.33,
     "ranks": {
-      "PPR": 298,
+      "PPR": 297,
       "HALF": 304,
-      "STD": 293
+      "STD": 294
     },
     "nSources": 3,
     "adj": 0,
@@ -3972,29 +3972,29 @@
     "name": "Mack Hollins",
     "pos": "WR",
     "team": "NE",
-    "avg": 298.67,
+    "avg": 299,
     "ranks": {
       "PPR": 296,
       "HALF": 296,
-      "STD": 304
+      "STD": 305
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 298.67
+    "sortAvg": 299
   },
   {
     "name": "Skyler Bell",
     "pos": "WR",
     "team": "BUF",
-    "avg": 299,
+    "avg": 300,
     "ranks": {
-      "PPR": 297,
-      "HALF": 300,
-      "STD": 300
+      "PPR": 298,
+      "HALF": 301,
+      "STD": 301
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 299
+    "sortAvg": 300
   },
   {
     "name": "DeMario Douglas",
@@ -4014,15 +4014,15 @@
     "name": "Darren Waller",
     "pos": "TE",
     "team": "CAR",
-    "avg": 304.67,
+    "avg": 304,
     "ranks": {
-      "PPR": 306,
+      "PPR": 305,
       "HALF": 307,
-      "STD": 301
+      "STD": 300
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 304.67
+    "sortAvg": 304
   },
   {
     "name": "Isaiah Bond",
@@ -4070,15 +4070,15 @@
     "name": "Jaydon Blue",
     "pos": "RB",
     "team": "FA",
-    "avg": 308,
+    "avg": 307.67,
     "ranks": {
       "PPR": 310,
       "HALF": 309,
-      "STD": 305
+      "STD": 304
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 308
+    "sortAvg": 307.67
   },
   {
     "name": "Jahan Dotson",
@@ -4169,15 +4169,15 @@
     "name": "Jake Tonges",
     "pos": "TE",
     "team": "SF",
-    "avg": 314.33,
+    "avg": 315,
     "ranks": {
       "PPR": 314,
-      "HALF": 317,
+      "HALF": 319,
       "STD": 312
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 314.33
+    "sortAvg": 315
   },
   {
     "name": "Darnell Washington",
@@ -4208,6 +4208,20 @@
     "sortAvg": 317.33
   },
   {
+    "name": "Jacob Saylors",
+    "pos": "RB",
+    "team": "DET",
+    "avg": 317.67,
+    "ranks": {
+      "PPR": 321,
+      "HALF": 317,
+      "STD": 315
+    },
+    "nSources": 3,
+    "adj": 0,
+    "sortAvg": 317.67
+  },
+  {
     "name": "Isaac Guerendo",
     "pos": "RB",
     "team": "SF",
@@ -4216,20 +4230,6 @@
       "PPR": 318,
       "HALF": 315,
       "STD": 321
-    },
-    "nSources": 3,
-    "adj": 0,
-    "sortAvg": 318
-  },
-  {
-    "name": "Jacob Saylors",
-    "pos": "RB",
-    "team": "DET",
-    "avg": 318,
-    "ranks": {
-      "PPR": 321,
-      "HALF": 318,
-      "STD": 315
     },
     "nSources": 3,
     "adj": 0,
@@ -4267,71 +4267,71 @@
     "name": "Xavier Hutchinson",
     "pos": "WR",
     "team": "HOU",
-    "avg": 323.67,
+    "avg": 324,
     "ranks": {
       "PPR": 323,
-      "HALF": 324,
+      "HALF": 325,
       "STD": 324
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 323.67
+    "sortAvg": 324
   },
   {
     "name": "Oscar Delp",
     "pos": "TE",
     "team": "NO",
-    "avg": 326,
-    "ranks": {
-      "PPR": 324,
-      "HALF": 329,
-      "STD": 325
-    },
-    "nSources": 3,
-    "adj": 0,
-    "sortAvg": 326
-  },
-  {
-    "name": "Bryce Lance",
-    "pos": "WR",
-    "team": "NO",
     "avg": 326.33,
     "ranks": {
-      "PPR": 326,
-      "HALF": 327,
-      "STD": 326
+      "PPR": 324,
+      "HALF": 330,
+      "STD": 325
     },
     "nSources": 3,
     "adj": 0,
     "sortAvg": 326.33
   },
   {
+    "name": "Bryce Lance",
+    "pos": "WR",
+    "team": "NO",
+    "avg": 326.67,
+    "ranks": {
+      "PPR": 326,
+      "HALF": 327,
+      "STD": 327
+    },
+    "nSources": 3,
+    "adj": 0,
+    "sortAvg": 326.67
+  },
+  {
     "name": "Jarquez Hunter",
     "pos": "RB",
     "team": "FA",
-    "avg": 327,
+    "avg": 326.67,
     "ranks": {
       "PPR": 328,
-      "HALF": 325,
+      "HALF": 324,
       "STD": 328
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 327
+    "sortAvg": 326.67
   },
   {
     "name": "Jalen Tolbert",
     "pos": "WR",
     "team": "MIA",
-    "avg": 327.33,
+    "avg": 327,
     "ranks": {
       "PPR": 327,
       "HALF": 328,
-      "STD": 327
+      "STD": 326
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 327.33
+    "sortAvg": 327
   },
   {
     "name": "Jake Elliott",
@@ -4348,20 +4348,6 @@
     "sortAvg": 330.67
   },
   {
-    "name": "Kendrick Bourne",
-    "pos": "WR",
-    "team": "ARI",
-    "avg": 332.67,
-    "ranks": {
-      "PPR": 332,
-      "HALF": 330,
-      "STD": 336
-    },
-    "nSources": 3,
-    "adj": 0,
-    "sortAvg": 332.67
-  },
-  {
     "name": "Carson Beck",
     "pos": "QB",
     "team": "ARI",
@@ -4376,18 +4362,32 @@
     "sortAvg": 333
   },
   {
+    "name": "Kendrick Bourne",
+    "pos": "WR",
+    "team": "ARI",
+    "avg": 333,
+    "ranks": {
+      "PPR": 332,
+      "HALF": 331,
+      "STD": 336
+    },
+    "nSources": 3,
+    "adj": 0,
+    "sortAvg": 333
+  },
+  {
     "name": "Cole Kmet",
     "pos": "TE",
     "team": "CHI",
-    "avg": 333.67,
+    "avg": 334,
     "ranks": {
       "PPR": 331,
-      "HALF": 335,
+      "HALF": 336,
       "STD": 335
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 333.67
+    "sortAvg": 334
   },
   {
     "name": "Dawson Knox",
@@ -4407,15 +4407,15 @@
     "name": "Jerome Ford",
     "pos": "RB",
     "team": "ARI",
-    "avg": 336,
+    "avg": 335.33,
     "ranks": {
       "PPR": 334,
-      "HALF": 331,
+      "HALF": 329,
       "STD": 343
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 336
+    "sortAvg": 335.33
   },
   {
     "name": "Charlie Smyth",
@@ -4435,15 +4435,15 @@
     "name": "Brandon Aiyuk",
     "pos": "WR",
     "team": "WAS",
-    "avg": 337.67,
+    "avg": 337,
     "ranks": {
       "PPR": 335,
-      "HALF": 348,
+      "HALF": 346,
       "STD": 330
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 337.67
+    "sortAvg": 337
   },
   {
     "name": "Joshua Palmer",
@@ -4477,29 +4477,29 @@
     "name": "Tyreek Hill",
     "pos": "WR",
     "team": "FA",
-    "avg": 340.33,
+    "avg": 340.67,
     "ranks": {
       "PPR": 343,
-      "HALF": 347,
+      "HALF": 348,
       "STD": 331
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 340.33
+    "sortAvg": 340.67
   },
   {
     "name": "Erick All Jr.",
     "pos": "TE",
     "team": "CIN",
-    "avg": 341.33,
+    "avg": 341,
     "ranks": {
       "PPR": 340,
-      "HALF": 336,
+      "HALF": 335,
       "STD": 348
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 341.33
+    "sortAvg": 341
   },
   {
     "name": "Roschon Johnson",
@@ -4519,29 +4519,29 @@
     "name": "Olamide Zaccheaus",
     "pos": "WR",
     "team": "ATL",
-    "avg": 343,
+    "avg": 342.33,
     "ranks": {
       "PPR": 338,
-      "HALF": 344,
-      "STD": 347
+      "HALF": 343,
+      "STD": 346
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 343
+    "sortAvg": 342.33
   },
   {
     "name": "Bam Knight",
     "pos": "RB",
     "team": "ARI",
-    "avg": 343.33,
+    "avg": 343,
     "ranks": {
       "PPR": 346,
-      "HALF": 345,
+      "HALF": 344,
       "STD": 339
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 343.33
+    "sortAvg": 343
   },
   {
     "name": "Tyler Higbee",
@@ -4561,29 +4561,43 @@
     "name": "Brenen Thompson",
     "pos": "WR",
     "team": "LAC",
-    "avg": 346.33,
+    "avg": 347.33,
     "ranks": {
-      "PPR": 348,
-      "HALF": 346,
+      "PPR": 350,
+      "HALF": 347,
       "STD": 345
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 346.33
+    "sortAvg": 347.33
   },
   {
     "name": "Malik Benson",
     "pos": "WR",
     "team": "LV",
-    "avg": 347.33,
+    "avg": 348,
     "ranks": {
       "PPR": 347,
-      "HALF": 343,
+      "HALF": 345,
       "STD": 352
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 347.33
+    "sortAvg": 348
+  },
+  {
+    "name": "Treylon Burks",
+    "pos": "WR",
+    "team": "WAS",
+    "avg": 349,
+    "ranks": {
+      "PPR": 348,
+      "HALF": 350,
+      "STD": 349
+    },
+    "nSources": 3,
+    "adj": 0,
+    "sortAvg": 349
   },
   {
     "name": "Zavion Thomas",
@@ -4600,144 +4614,130 @@
     "sortAvg": 349.33
   },
   {
-    "name": "Treylon Burks",
-    "pos": "WR",
-    "team": "WAS",
-    "avg": 351,
-    "ranks": {
-      "PPR": 353,
-      "HALF": 350,
-      "STD": 350
-    },
-    "nSources": 3,
-    "adj": 0,
-    "sortAvg": 351
-  },
-  {
     "name": "Noah Gray",
     "pos": "TE",
     "team": "KC",
-    "avg": 352.33,
+    "avg": 352.67,
     "ranks": {
       "PPR": 349,
       "HALF": 353,
-      "STD": 355
+      "STD": 356
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 352.33
-  },
-  {
-    "name": "Luke McCaffrey",
-    "pos": "WR",
-    "team": "WAS",
-    "avg": 354.67,
-    "ranks": {
-      "PPR": 356,
-      "HALF": 351,
-      "STD": 357
-    },
-    "nSources": 3,
-    "adj": 0,
-    "sortAvg": 354.67
+    "sortAvg": 352.67
   },
   {
     "name": "Tyler Bass",
     "pos": "K",
     "team": "BUF",
-    "avg": 354.67,
+    "avg": 353.33,
     "ranks": {
-      "PPR": 358,
-      "HALF": 355,
-      "STD": 351
+      "PPR": 356,
+      "HALF": 354,
+      "STD": 350
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 354.67
+    "sortAvg": 353.33
   },
   {
-    "name": "Trey Smack",
-    "pos": "K",
-    "team": "GB",
-    "avg": 355.33,
+    "name": "Luke McCaffrey",
+    "pos": "WR",
+    "team": "WAS",
+    "avg": 354.33,
     "ranks": {
       "PPR": 355,
-      "HALF": 362,
-      "STD": 349
+      "HALF": 351,
+      "STD": 357
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 355.33
+    "sortAvg": 354.33
   },
   {
-    "name": "Jalen Royals",
+    "name": "Roman Wilson",
     "pos": "WR",
-    "team": "KC",
+    "team": "PIT",
     "avg": 356.33,
     "ranks": {
-      "PPR": 350,
-      "HALF": 360,
-      "STD": 359
+      "PPR": 357,
+      "HALF": 352,
+      "STD": 360
     },
     "nSources": 3,
     "adj": 0,
     "sortAvg": 356.33
   },
   {
-    "name": "Roman Wilson",
-    "pos": "WR",
-    "team": "PIT",
-    "avg": 357.33,
+    "name": "Trey Smack",
+    "pos": "K",
+    "team": "GB",
+    "avg": 356.67,
     "ranks": {
-      "PPR": 359,
-      "HALF": 352,
-      "STD": 361
+      "PPR": 358,
+      "HALF": 361,
+      "STD": 351
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 357.33
+    "sortAvg": 356.67
   },
   {
-    "name": "Mac Jones",
-    "pos": "QB",
-    "team": "SF",
+    "name": "Jalen Royals",
+    "pos": "WR",
+    "team": "KC",
     "avg": 357.67,
     "ranks": {
-      "PPR": 351,
-      "HALF": 354,
-      "STD": 368
+      "PPR": 352,
+      "HALF": 362,
+      "STD": 359
     },
     "nSources": 3,
     "adj": 0,
     "sortAvg": 357.67
   },
   {
-    "name": "J.J. McCarthy",
+    "name": "Mac Jones",
     "pos": "QB",
-    "team": "NYG",
+    "team": "SF",
     "avg": 358.33,
     "ranks": {
-      "PPR": 352,
-      "HALF": 357,
-      "STD": 366
+      "PPR": 351,
+      "HALF": 356,
+      "STD": 368
     },
     "nSources": 3,
     "adj": 0,
     "sortAvg": 358.33
   },
   {
-    "name": "KaVontae Turpin",
-    "pos": "WR",
-    "team": "DAL",
-    "avg": 360,
+    "name": "J.J. McCarthy",
+    "pos": "QB",
+    "team": "NYG",
+    "avg": 358.67,
     "ranks": {
-      "PPR": 368,
-      "HALF": 356,
-      "STD": 356
+      "PPR": 353,
+      "HALF": 357,
+      "STD": 366
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 360
+    "sortAvg": 358.67
+  },
+  {
+    "name": "KaVontae Turpin",
+    "pos": "WR",
+    "team": "DAL",
+    "avg": 358.67,
+    "ranks": {
+      "PPR": 367,
+      "HALF": 355,
+      "STD": 354
+    },
+    "nSources": 3,
+    "adj": 0,
+    "sortAvg": 358.67
   },
   {
     "name": "Kalif Raymond",
@@ -4754,60 +4754,46 @@
     "sortAvg": 360.67
   },
   {
-    "name": "Max Klare",
-    "pos": "TE",
+    "name": "Konata Mumpfield",
+    "pos": "WR",
     "team": "LAR",
     "avg": 364,
     "ranks": {
       "PPR": 364,
-      "HALF": 366,
-      "STD": 362
+      "HALF": 363,
+      "STD": 365
     },
     "nSources": 3,
     "adj": 0,
     "sortAvg": 364
   },
   {
-    "name": "Konata Mumpfield",
-    "pos": "WR",
+    "name": "Max Klare",
+    "pos": "TE",
     "team": "LAR",
     "avg": 364.67,
     "ranks": {
-      "PPR": 365,
-      "HALF": 364,
-      "STD": 365
+      "PPR": 366,
+      "HALF": 366,
+      "STD": 362
     },
     "nSources": 3,
     "adj": 0,
     "sortAvg": 364.67
   },
   {
-    "name": "Raheim Sanders",
-    "pos": "RB",
-    "team": "CLE",
-    "avg": 365.67,
-    "ranks": {
-      "PPR": 376,
-      "HALF": 367,
-      "STD": 354
-    },
-    "nSources": 3,
-    "adj": 0,
-    "sortAvg": 365.67
-  },
-  {
     "name": "Sione Vaki",
     "pos": "RB",
     "team": "DET",
-    "avg": 365.67,
+    "avg": 365.33,
     "ranks": {
       "PPR": 373,
-      "HALF": 361,
+      "HALF": 360,
       "STD": 363
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 365.67
+    "sortAvg": 365.33
   },
   {
     "name": "Ja'Tavion Sanders",
@@ -4824,14 +4810,14 @@
     "sortAvg": 366
   },
   {
-    "name": "Odell Beckham Jr.",
-    "pos": "WR",
-    "team": "MIN",
+    "name": "Raheim Sanders",
+    "pos": "RB",
+    "team": "CLE",
     "avg": 366.33,
     "ranks": {
-      "PPR": 367,
-      "HALF": 363,
-      "STD": 369
+      "PPR": 377,
+      "HALF": 367,
+      "STD": 355
     },
     "nSources": 3,
     "adj": 0,
@@ -4841,86 +4827,114 @@
     "name": "Eli Heidenreich",
     "pos": "RB",
     "team": "PIT",
-    "avg": 366.67,
+    "avg": 367,
     "ranks": {
       "PPR": 361,
       "HALF": 368,
-      "STD": 371
+      "STD": 372
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 366.67
+    "sortAvg": 367
+  },
+  {
+    "name": "Odell Beckham Jr.",
+    "pos": "WR",
+    "team": "MIN",
+    "avg": 367.33,
+    "ranks": {
+      "PPR": 368,
+      "HALF": 365,
+      "STD": 369
+    },
+    "nSources": 3,
+    "adj": 0,
+    "sortAvg": 367.33
   },
   {
     "name": "Cedric Tillman",
     "pos": "WR",
     "team": "NO",
-    "avg": 368.33,
+    "avg": 368,
     "ranks": {
       "PPR": 363,
-      "HALF": 375,
+      "HALF": 374,
       "STD": 367
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 368.33
+    "sortAvg": 368
   },
   {
     "name": "Justin Fields",
     "pos": "QB",
     "team": "KC",
-    "avg": 369,
+    "avg": 369.33,
     "ranks": {
       "PPR": 362,
-      "HALF": 372,
+      "HALF": 373,
       "STD": 373
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 369
+    "sortAvg": 369.33
   },
   {
     "name": "Rasheen Ali",
     "pos": "RB",
     "team": "BAL",
-    "avg": 372.67,
+    "avg": 372.33,
     "ranks": {
       "PPR": 372,
-      "HALF": 371,
+      "HALF": 370,
       "STD": 375
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 372.67
+    "sortAvg": 372.33
   },
   {
     "name": "Jordan Whittington",
     "pos": "WR",
     "team": "LAR",
-    "avg": 401,
+    "avg": 400.33,
     "ranks": {
-      "PPR": 404,
+      "PPR": 403,
       "HALF": 393,
-      "STD": 406
+      "STD": 405
     },
     "nSources": 3,
     "adj": -28,
     "handcuffBoost": "Handcuff for Puka Nacua (Q)",
-    "sortAvg": 373
+    "sortAvg": 372.33
+  },
+  {
+    "name": "Joe Mixon",
+    "pos": "RB",
+    "team": "SEA",
+    "avg": 375.33,
+    "ranks": {
+      "PPR": 379,
+      "HALF": 376,
+      "STD": 371
+    },
+    "nSources": 3,
+    "adj": 0,
+    "sortAvg": 375.33
   },
   {
     "name": "Kevin Coleman Jr.",
     "pos": "WR",
     "team": "MIA",
-    "avg": 374.67,
+    "avg": 375.67,
     "ranks": {
-      "PPR": 374,
-      "HALF": 374,
-      "STD": 376
+      "PPR": 375,
+      "HALF": 375,
+      "STD": 377
     },
     "nSources": 3,
     "adj": 0,
-    "sortAvg": 374.67
+    "sortAvg": 375.67
   },
   {
     "name": "Noah Fant",
@@ -4928,26 +4942,12 @@
     "team": "NO",
     "avg": 375.67,
     "ranks": {
-      "PPR": 375,
-      "HALF": 370,
+      "PPR": 374,
+      "HALF": 371,
       "STD": 382
     },
     "nSources": 3,
     "adj": 0,
     "sortAvg": 375.67
-  },
-  {
-    "name": "Ty Simpson",
-    "pos": "QB",
-    "team": "LAR",
-    "avg": 376.33,
-    "ranks": {
-      "PPR": 371,
-      "HALF": 377,
-      "STD": 381
-    },
-    "nSources": 3,
-    "adj": 0,
-    "sortAvg": 376.33
   }
 ]
