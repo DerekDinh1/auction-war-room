@@ -1,92 +1,13 @@
 {
-  "generatedAt": "2026-12-13T05:30:20.987Z",
-  "previousGeneratedAt": "2026-12-12T06:56:14.707Z",
-  "summary": "Top-350 re-ranked from FantasyPros · 77 rank moves · 1 in · 1 out",
-  "rankChanges": 77,
-  "enteredCount": 1,
-  "exitedCount": 1,
+  "generatedAt": "2026-12-14T04:51:14.686Z",
+  "previousGeneratedAt": "2026-12-13T05:30:20.987Z",
+  "summary": "Top-350 re-ranked from FantasyPros · 0 rank moves · 0 in · 0 out",
+  "rankChanges": 0,
+  "enteredCount": 0,
+  "exitedCount": 0,
   "injuryAdjustments": 30,
   "count": 350,
-  "highlights": [
-    {
-      "type": "rise",
-      "name": "Rico Dowdle",
-      "pos": "RB",
-      "team": "PIT",
-      "from": 77,
-      "to": 75
-    },
-    {
-      "type": "drop",
-      "name": "Tre' Harris",
-      "pos": "WR",
-      "team": "LAC",
-      "from": 167,
-      "to": 169
-    },
-    {
-      "type": "rise",
-      "name": "Terrance Ferguson",
-      "pos": "TE",
-      "team": "LAR",
-      "from": 169,
-      "to": 167
-    },
-    {
-      "type": "drop",
-      "name": "Kendre Miller",
-      "pos": "RB",
-      "team": "DAL",
-      "from": 207,
-      "to": 209
-    },
-    {
-      "type": "drop",
-      "name": "Andy Borregales",
-      "pos": "K",
-      "team": "NE",
-      "from": 228,
-      "to": 230
-    },
-    {
-      "type": "drop",
-      "name": "Evan Engram",
-      "pos": "TE",
-      "team": "DEN",
-      "from": 231,
-      "to": 233
-    },
-    {
-      "type": "rise",
-      "name": "Chris Brooks",
-      "pos": "RB",
-      "team": "GB",
-      "from": 236,
-      "to": 234
-    },
-    {
-      "type": "rise",
-      "name": "Tank Dell",
-      "pos": "WR",
-      "team": "HOU",
-      "from": 255,
-      "to": 253
-    },
-    {
-      "type": "entered",
-      "name": "Ty Simpson",
-      "pos": "QB",
-      "team": "LAR",
-      "rank": 350
-    },
-    {
-      "type": "exited",
-      "name": "Joe Mixon",
-      "pos": "RB",
-      "team": "SEA",
-      "rank": 348
-    }
-  ],
+  "highlights": [],
   "injuryHighlights": [],
   "injuryWatch": [
     {
