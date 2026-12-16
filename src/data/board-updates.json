@@ -1,13 +1,78 @@
 {
-  "generatedAt": "2026-12-16T06:54:15.884Z",
-  "previousGeneratedAt": "2026-12-15T11:12:17.483Z",
-  "summary": "Top-350 re-ranked from FantasyPros · 0 rank moves · 0 in · 0 out",
-  "rankChanges": 0,
+  "generatedAt": "2026-12-16T22:03:55.528Z",
+  "previousGeneratedAt": "2026-12-16T06:54:15.884Z",
+  "summary": "Top-350 re-ranked from FantasyPros · 154 rank moves · 0 in · 0 out",
+  "rankChanges": 154,
   "enteredCount": 0,
   "exitedCount": 0,
   "injuryAdjustments": 30,
   "count": 350,
-  "highlights": [],
+  "highlights": [
+    {
+      "type": "rise",
+      "name": "Odell Beckham Jr.",
+      "pos": "WR",
+      "team": "MIN",
+      "from": 343,
+      "to": 339
+    },
+    {
+      "type": "drop",
+      "name": "Jerry Jeudy",
+      "pos": "WR",
+      "team": "CLE",
+      "from": 165,
+      "to": 168
+    },
+    {
+      "type": "rise",
+      "name": "Terrance Ferguson",
+      "pos": "TE",
+      "team": "LAR",
+      "from": 169,
+      "to": 166
+    },
+    {
+      "type": "drop",
+      "name": "Kaleb Johnson",
+      "pos": "RB",
+      "team": "GB",
+      "from": 223,
+      "to": 226
+    },
+    {
+      "type": "rise",
+      "name": "Caleb Douglas",
+      "pos": "WR",
+      "team": "MIA",
+      "from": 226,
+      "to": 223
+    },
+    {
+      "type": "drop",
+      "name": "Shedeur Sanders",
+      "pos": "QB",
+      "team": "CLE",
+      "from": 268,
+      "to": 271
+    },
+    {
+      "type": "drop",
+      "name": "Oscar Delp",
+      "pos": "TE",
+      "team": "NO",
+      "from": 303,
+      "to": 306
+    },
+    {
+      "type": "drop",
+      "name": "Noah Gray",
+      "pos": "TE",
+      "team": "KC",
+      "from": 327,
+      "to": 330
+    }
+  ],
   "injuryHighlights": [],
   "injuryWatch": [
     {
